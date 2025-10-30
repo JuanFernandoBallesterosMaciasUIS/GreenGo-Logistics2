@@ -225,10 +225,11 @@ class _DeliveryPersonScreenState extends State<DeliveryPersonScreen>
                     const SizedBox(height: 16),
                     Text(
                       'Confirmar Entrega',
-                      style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                            color: Colors.white,
-                            fontWeight: FontWeight.bold,
-                          ),
+                      style:
+                          Theme.of(context).textTheme.headlineMedium?.copyWith(
+                                color: Colors.white,
+                                fontWeight: FontWeight.bold,
+                              ),
                       textAlign: TextAlign.center,
                     ),
                   ],
@@ -257,7 +258,10 @@ class _DeliveryPersonScreenState extends State<DeliveryPersonScreen>
                         children: [
                           Text(
                             'Detalles de la Entrega',
-                            style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                            style: Theme.of(context)
+                                .textTheme
+                                .titleLarge
+                                ?.copyWith(
                                   color: AppTheme.primaryGreen,
                                   fontWeight: FontWeight.bold,
                                 ),
@@ -267,7 +271,8 @@ class _DeliveryPersonScreenState extends State<DeliveryPersonScreen>
                           const SizedBox(height: 8),
                           _buildDetailRow('Dirección:', delivery.address),
                           const SizedBox(height: 8),
-                          _buildDetailRow('Repartidor:', delivery.deliveryPerson),
+                          _buildDetailRow(
+                              'Repartidor:', delivery.deliveryPerson),
                         ],
                       ),
                     ),
